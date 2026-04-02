@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: Arial;
+    }
+
+    body {
+      background: black;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 50px;
+    }
+
+    .logo {
+      color: red;
+    }
+
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: red;
+    }
+
+    /* HOME */
+    .home {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      height: 90vh;
+    }
+
+    .home-text h1 span {
+      color: red;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border: 1px solid red;
+      color: red;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: red;
+      color: black;
+    }
+
+    /* IMAGE */
+    .home-img img {
+      width: 500px;
+      border-radius: 100%;
+      border: 5px solid red;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 60px;
+      text-align: center;
+    }
+
+    /* SKILLS */
+    .skills-box {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .skills-box div {
+      border: 1px solid red;
+      padding: 15px;
+    }
+
+    /* PROJECTS */
+    .projects-box {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid red;
+      padding: 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* CONTACT */
+    form {
+      display: flex;
+      flex-direction: column;
+      width: 300px;
+      margin: auto;
+    }
+
+    input, textarea {
+      margin: 10px;
+      padding: 10px;
+    }
+
+    button {
+      background: red;
+      color: black;
+      padding: 10px;
+      border: none;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<header>
+  <h2 class="logo">My Portfolio</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+  <div class="home-text">
+    <h1>Hi, It's <span>ASWINI B</span></h1><br>
+    <h3>Fullstack Developer</h3><br>
+    <p>Passionate Web Developer creating modern UI websites.</p>
+  </div>
+
+  <div class="home-img">
+    <img src="img.jpeg" alt="">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Full Stack Developer who loves turning ideas into interactive and scalable web applications.
+    I continuously explore new technologies to improve my skills and deliver better solutions.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2><br>
+  <div class="skills-box">
+    <div>HTML</div>
+    <div>CSS</div>
+    <div>JavaScript</div>
+    <div>React</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-box">
+    <a href="project1.html" class="card">Project 1</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="ASWINI B">
+    <input type="email" placeholder="ashucb165@gmail.com">
+
+    <div class="hero-actions">
+      <a class="btn" href="https://www.linkedin.com/in/aswini-b-222472251" target="_blank">LinkedIn Profile</a>
+      <a class="btn" href="https://github.com/asmku251C2S20654" target="_blank">GitHub Profile</a>
+      <a class="btn" href="resume.pdf" target="_blank">Resume</a>
+    </div>
+  </form>
+</section>
+
+</body>
+</html>
